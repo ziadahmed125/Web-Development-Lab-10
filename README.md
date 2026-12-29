@@ -10,6 +10,18 @@ docker compose up --build
 
 This starts the server on `http://localhost:5000` and a MongoDB container. Without Compose, set `MONGO_URI` (and optionally `PORT`), then run `npm install` and `npm start`. Run the tests with `npm test`.
 
+## Frontend
+
+A React page in `client/` that lists, adds and deletes books.
+
+```bash
+cd client
+npm install
+npm run dev
+```
+
+It calls `http://localhost:5000` unless `VITE_API_URL` is set when it is built. On Railway it is a second service with Root Directory `/client` and `VITE_API_URL` set to the backend's URL. Set `CLIENT_URL` on the backend to the frontend's URL (no trailing slash) so CORS allows only that site.
+
 ## Data model
 
 | Field       | Type    | Notes                                    |

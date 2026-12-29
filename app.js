@@ -1,7 +1,10 @@
 const express = require("express");
 const mongoose = require("mongoose");
+const cors = require("cors");
 
 const app = express();
+// Lets the React frontend call this API from its own domain
+app.use(cors({ origin: process.env.CLIENT_URL }));
 app.use(express.json());
 
 // Schema: the shape of a book

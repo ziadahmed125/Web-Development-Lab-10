@@ -19,3 +19,5 @@ jobs:
       - run: npm test
       - name: Docker build check
         run: docker build -t first-time .
+      - name: Frontend build check
+        run: docker build -t books-client client

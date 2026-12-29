@@ -20,7 +20,7 @@ npm install
 npm run dev
 ```
 
-It calls `http://localhost:5000` unless `VITE_API_URL` is set when it is built. On Railway it is a second service with Root Directory `/client` and `VITE_API_URL` set to the backend's URL. Set `CLIENT_URL` on the backend to the frontend's URL (no trailing slash) so CORS allows only that site.
+It calls `http://localhost:5000` unless `VITE_API_URL` is set when it is built. The backend must have `CLIENT_URL=http://localhost:5173` to accept it; Compose already sets this. On Railway it is a second service with Root Directory `/client` and `VITE_API_URL` set to the backend's URL. Set `CLIENT_URL` on the backend to the frontend's URL (no trailing slash) so CORS allows only that site.
 
 ## Data model
 
